@@ -1,0 +1,19 @@
+{
+  "name": "YAP-SAT PRO – Şantiye Maliyet ve Finans Takip Platformu",
+  "short_name": "YAP-SAT PRO",
+  "description": "Dört ortaklı yap-sat inşaat şirketleri için mobil öncelikli şantiye maliyet, borç/ödeme ve kârlılık takip platformu.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090D16",
+  "theme_color": "#090D16",
+  "lang": "tr-TR",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
